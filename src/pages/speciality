@@ -1,0 +1,40 @@
+speciality
+
+General physician
+Gynecologist
+Dermatologist
+Pediatricians
+Neurologist
+Gastroenterologist
+
+
+example record
+
+{
+
+  "name": "r4r45t",
+  "email": "dgwejgeyf@gmail.com",
+  "password": "$2b$10$DkoWuTAzxOISu/yZ/xbxEO8MY8s0wN.BPqQ1ny7LYJB5FzQ8sg/5C", // copy page for all record
+  "image": "https://res.cloudinary.com/dxfqemcrn/image/upload/v1777616901/haultl4vsyx9k8k60ib6.jpg", // copy page for all record
+  "speciality": "Dermatologist", // pick from above option 
+  "degree": "MBBS", // 
+  "experience": "1 Year",
+  "about": "na",
+  "available": true,
+  "fees": 200,
+  "address": {
+    "line1": "Add1",
+    "line2": "Add1"
+  },
+  "date": 1777616901982,
+  "slots_booked": {
+    "1_5_2026": [
+      "01:30 PM",
+      "02:00 PM"
+    ],
+    "2_5_2026": [
+      "10:30 AM",
+      "10:00 AM"
+    ]
+  },
+}
